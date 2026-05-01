@@ -1,4 +1,4 @@
-#include "WebSocketServerModule.h"
+#include "NetworkCore.h"
 
 #include <ixwebsocket/IXNetSystem.h>
 #include <ixwebsocket/IXWebSocketMessage.h>
