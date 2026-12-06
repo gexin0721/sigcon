@@ -72,8 +72,15 @@
 
 #include <stdint.h>
 
-#include "config.h"
-#include "debug_assert.h"
+/* ======================= [变更注释] 极简化重构 2026-12-06 =======================
+ * 本文件由 CONFIG/interface/FreeRTOSConfig.h 迁移至 USER/（CONFIG 文件夹已随
+ * 极简化重构整体删除）。
+ * 同时移除以下两行 include，原因：经核实二者提供的宏在本文件中均未被使用，
+ * 且 configASSERT 相关配置全程处于注释状态（引用 config.h 仅是为了已注释的
+ * printf 断言，引用 debug_assert.h 仅是为了已注释的 assertFail 断言）：
+ *   #include "config.h"
+ *   #include "debug_assert.h"
+ * ============================================================================== */
 
 //断言
 //#define vAssertCalled(char,int) printf("Error:%s,%d\r\n",char,int)
