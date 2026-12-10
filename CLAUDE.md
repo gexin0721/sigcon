@@ -52,6 +52,5 @@
 
 - 全工程源码为 **GBK 编码 + CRLF 换行**（中文注释）：
   - `main.c`、`FreeRTOSConfig.h`、`readme.txt`、`uvoptx` 等不可直接用常规文本编辑工具修改
-  - **修改 GBK 文件的固定流程**：Write 写 UTF-8 临时文件（放 %TEMP%）→ PowerShell 以 UTF-8 读入 → CRLF 归一化 → 以 GBK 写出 → 删除临时文件；PowerShell 命令行内不出现中文字符串
 - `uvprojx` 为 UTF-8（XML），可直接编辑
 - 新建源码文件一律保持 GBK + CRLF，与工程一致
